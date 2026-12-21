@@ -1,4 +1,4 @@
-/* Katori: read a backlit 7-segment kitchen-scale display from a photo, on the phone (no internet).
+/* Pateela: read a backlit 7-segment kitchen-scale display from a photo, on the phone (no internet).
    Made for LCD scales such as Etekcity (dark segments on a bright backlit panel).
    readSeg7(canvasOrImage) -> {v, text, conf, box:{x,y,w,h} in source pixels, why} or {v:null, why} */
 (function(){
