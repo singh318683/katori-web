@@ -1,4 +1,4 @@
-// Katori short links: POST {k:'r'|'z', c:'<packed recipes>'} -> {id}; GET /r/<id> -> redirect to /#<k>=<c>
+// Pateela short links: POST {k:'r'|'z', c:'<packed recipes>'} -> {id}; GET /r/<id> -> redirect to /#<k>=<c>
 // Needs a Vercel Blob store connected to this project (it adds BLOB_READ_WRITE_TOKEN).
 import { put, head, list, del } from '@vercel/blob';
 const ok = s => typeof s === 'string' && /^[A-Za-z0-9_\-]{8,12000}$/.test(s);

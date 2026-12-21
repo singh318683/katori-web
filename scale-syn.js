@@ -1,4 +1,4 @@
-/* Katori photo + scale: item matching list (step 3).
+/* Pateela photo + scale: item matching list (step 3).
    Each entry: ingredient id -> names people and packets use (English, Hinglish, Hindi script, common packet words).
    Matching is on whole words, lower case, after removing punctuation. Longest match wins. */
 window.SCALE_SYN={

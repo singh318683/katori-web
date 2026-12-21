@@ -1,0 +1,24 @@
+{
+  "appId": "com.ikshana.pateela",
+  "appName": "Pateela",
+  "webDir": "www",
+  "android": {
+    "path": "android",
+    "minWebViewVersion": 70
+  },
+  "server": {
+    "androidScheme": "https",
+    "hostname": "localhost"
+  },
+  "plugins": {
+    "SystemBars": {
+      "style": "DARK",
+      "insetsHandling": "css",
+      "initialViewportFitValueHint": "cover"
+    },
+    "LocalNotifications": {
+      "smallIcon": "ic_stat_pateela",
+      "iconColor": "#A3472A"
+    }
+  }
+}
